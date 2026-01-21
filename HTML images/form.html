@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorHub India</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .creator-card img {
+      height: 300px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">CreatorHub 🇮🇳</a>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <h2 class="mb-4 text-center">Top Indian Creators</h2>
+    <div class="row g-4">
+      
+      <!-- Creator Card 1 -->
+      <div class="col-md-4">
+        <div class="card creator-card">
+          <img src="https://via.placeholder.com/400x300?text=Priya" class="card-img-top" alt="Priya" />
+          <div class="card-body">
+            <h5 class="card-title">Priya Sharma</h5>
+            <p class="card-text">Fitness & Lifestyle</p>
+            <p><strong>₹499/month</strong></p>
+            <button class="btn btn-primary w-100" onclick="subscribe('Priya Sharma')">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Creator Card 2 -->
+      <div class="col-md-4">
+        <div class="card creator-card">
+          <img src="https://via.placeholder.com/400x300?text=Anjali" class="card-img-top" alt="Anjali" />
+          <div class="card-body">
+            <h5 class="card-title">Anjali Mehra</h5>
+            <p class="card-text">Art & Painting</p>
+            <p><strong>₹299/month</strong></p>
+            <button class="btn btn-primary w-100" onclick="subscribe('Anjali Mehra')">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Creator Card 3 -->
+      <div class="col-md-4">
+        <div class="card creator-card">
+          <img src="https://via.placeholder.com/400x300?text=Ritika" class="card-img-top" alt="Ritika" />
+          <div class="card-body">
+            <h5 class="card-title">Ritika Singh</h5>
+            <p class="card-text">Fashion & Beauty</p>
+            <p><strong>₹699/month</strong></p>
+            <button class="btn btn-primary w-100" onclick="subscribe('Ritika Singh')">Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    &copy; 2025 CreatorHub India. All rights reserved.
+  </footer>
+
+  <script>
+    function subscribe(name) {
+      alert(`Thanks for subscribing to ${name}'s content! (This is a mock action)`);
+    }
+  </script>
+
+</body>
+</html>
